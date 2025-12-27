@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0f3c8791c3c6f2107eb1533ed4013116" label="Matérias" max_length="40" name="x_1547713_gest_o_0_materias" text_index="true" type="collection">
+        <element choice="3" default="ativo" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Ativo" sequence="0" value="ativo"/>
+                <element inactive_on_update="false" label="Inativo" sequence="1" value="inativo"/>
+            </choice>
+        </element>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="Carga horária" max_length="40" name="carga_horaria" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Professor" max_length="32" name="professor" reference="x_1547713_gest_o_0_professores" type="reference"/>
+        <element display="true" label="Nome" max_length="100" name="nome" type="string"/>
+        <index name="index">
+            <element name="professor"/>
+        </index>
+        <index name="index2">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

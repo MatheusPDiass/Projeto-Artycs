@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom">
+    <sc_cat_item_user_criteria_mtom action="DELETE">
+        <sc_cat_item display_value="Cadastro de professores">f1141b55c30af2107eb1533ed4013129</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 15:47:36</sys_created_on>
+        <sys_id>a484db95c30af2107eb1533ed401316b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Cadastro de professores.Any User</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_a484db95c30af2107eb1533ed401316b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 15:47:36</sys_updated_on>
+        <user_criteria display_value="Any User">fb1166d64fff0200086eeed18110c7ab</user_criteria>
+    </sc_cat_item_user_criteria_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</application>
+        <file_path/>
+        <instance_id>28e81311dbae311c199b172913961925</instance_id>
+        <instance_name>dev213003</instance_name>
+        <name>sc_cat_item_user_criteria_mtom_a484db95c30af2107eb1533ed401316b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom"><sc_cat_item_user_criteria_mtom action="INSERT_OR_UPDATE"><sc_cat_item display_value="Cadastro de professores">f1141b55c30af2107eb1533ed4013129</sc_cat_item><sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 15:47:36</sys_created_on><sys_id>a484db95c30af2107eb1533ed401316b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Cadastro de professores.Any User</sys_name><sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package><sys_policy/><sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope><sys_update_name>sc_cat_item_user_criteria_mtom_a484db95c30af2107eb1533ed401316b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 15:47:36</sys_updated_on><user_criteria display_value="Any User">fb1166d64fff0200086eeed18110c7ab</user_criteria></sc_cat_item_user_criteria_mtom></record_update>]]></payload>
+        <payload_hash>70396123</payload_hash>
+        <record_name>Cadastro de professores.Any User</record_name>
+        <reverted_from/>
+        <source>d99a479dc386f2107eb1533ed4013190</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 15:47:36</sys_created_on>
+        <sys_id>a084db95c30af2107eb1533ed4013173</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b5631b35b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 15:47:36</sys_updated_on>
+        <type>Catalog Item Available for</type>
+        <update_guid>6c84db95d90af21007c035afe070d171</update_guid>
+        <update_guid_history>6c84db95d90af21007c035afe070d171:70396123</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Cadastro de professores.Any User">f2841f95c30af2107eb1533ed40131b9</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 15:47:45</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_user_criteria_mtom">sc_cat_item_user_criteria_mtom</sys_db_object>
+        <sys_id>13a7bb3aeaa043daba650bfca45ecae4</sys_id>
+        <sys_metadata>a484db95c30af2107eb1533ed401316b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Cadastro de professores.Any User</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_scope_delete display_value="">1a726f3e003647f483689020b3c4a931</sys_scope_delete>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_a484db95c30af2107eb1533ed401316b</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_user_criteria_mtom_a484db95c30af2107eb1533ed401316b">a084db95c30af2107eb1533ed4013173</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 15:47:45</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

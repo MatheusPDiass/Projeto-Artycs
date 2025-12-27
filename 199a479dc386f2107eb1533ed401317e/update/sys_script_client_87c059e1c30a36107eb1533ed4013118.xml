@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>email</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Mascara email - Alunos</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    var emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    if (!emailRegex.test(newValue)) {
+        alert("Formato de e-mail inválido!");
+        g_form.clearValue('u_email'); // Opcional: limpa o campo se estiver errado
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-26 00:51:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>87c059e1c30a36107eb1533ed4013118</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Mascara email - Alunos</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_update_name>sys_script_client_87c059e1c30a36107eb1533ed4013118</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-26 00:51:43</sys_updated_on>
+        <table>x_1547713_gest_o_0_alunos</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

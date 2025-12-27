@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>carga_horaria</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 22:14:32</sys_created_on>
+        <sys_id>701de4a9c3c236107eb1533ed401310a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>carga_horaria</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_update_name>sys_ui_policy_action_701de4a9c3c236107eb1533ed401310a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 22:14:32</sys_updated_on>
+        <table>x_1547713_gest_o_0_materias</table>
+        <ui_policy display_value="Mandatory fields">fc1de4a9c3c236107eb1533ed4013100</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=701de4a9c3c236107eb1533ed401310a"/>
+</record_update>

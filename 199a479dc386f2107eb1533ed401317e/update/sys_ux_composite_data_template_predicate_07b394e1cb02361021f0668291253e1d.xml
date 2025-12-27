@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_template_predicate">
+    <sys_ux_composite_data_template_predicate action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition/>
+        <custom_condition/>
+        <custom_field_list/>
+        <field_list>due_date,short_description,number,state</field_list>
+        <name>My request - incident predicate</name>
+        <order/>
+        <predicate_bundle display_value="My requests - incident bundle">0fb394e13b0236108886fb47e178a523</predicate_bundle>
+        <required_roles/>
+        <sys_class_name>sys_ux_composite_data_template_predicate</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 20:23:54</sys_created_on>
+        <sys_id>07b394e1cb02361021f0668291253e1d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>My request - incident predicate</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_update_name>sys_ux_composite_data_template_predicate_07b394e1cb02361021f0668291253e1d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 20:23:54</sys_updated_on>
+        <table>incident</table>
+        <ux_template display_value="Item produced template">0bb394e1890236101f4899feb1cfd821</ux_template>
+    </sys_ux_composite_data_template_predicate>
+</record_update>

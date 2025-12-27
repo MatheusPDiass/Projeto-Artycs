@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent/>
+        <macroponent_config>{
+    "5865e308432021105571609dc7b8f23b": {
+        "actionConfigId": "df28e3db0f1210107d20409dc4767ee0",
+        "allRecordsSelected": false,
+        "columnFilteringPopoverDisplay": "",
+        "columnLimit": 0,
+        "columnPreferenceKey": "",
+        "columns": "number,nome,carga_horaria,professor,status",
+        "currentPage": 0,
+        "enableCellFiltering": true,
+        "enableColumnFiltering": true,
+        "enableColumnGrouping": true,
+        "enableColumnSorting": true,
+        "enableDeclarativeActions": true,
+        "enableDotWalk": true,
+        "enableInfiniteScroll": false,
+        "enableLiveList": false,
+        "enableQuickEdit": false,
+        "enableQuickFormNavigation": true,
+        "enableReferenceLinks": true,
+        "enforceViewRulesForQuickForm": false,
+        "fetchHighlightedValues": true,
+        "filter": "",
+        "fixedFilter": "",
+        "groupBy": "",
+        "listControllerId": "GTAJXv47UA0Ku9ZILFgcrA43nB",
+        "listId": null,
+        "listType": "simple",
+        "liveUpdates": "off",
+        "nestBy": "",
+        "onlyEnableSelectionWhenRequiredByActions": true,
+        "pageSysId": "174ecbd5f5c6f21010f9618af7cbeaf7",
+        "showListOpenedByLinkSection": null,
+        "table": "x_1547713_gest_o_0_materias",
+        "view": ""
+    },
+    "table": "x_1547713_gest_o_0_professores",
+    "sysId": "97b1d0adc3cef2107eb1533ed40131e9",
+    "query": null,
+    "views": null,
+    "activityLogs": null,
+    "extraParams": null,
+    "fields": null,
+    "screen": null,
+    "selectedTabIndex": null,
+    "userPrefs": null,
+    "sysparmView": null
+}</macroponent_config>
+        <screen display_value="Default">538e8759c3c6f2107eb1533ed401312a</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 15:21:34</sys_created_on>
+        <sys_id>578e8759c3c6f2107eb1533ed4013130</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_578e8759c3c6f2107eb1533ed4013130</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 22:01:48</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

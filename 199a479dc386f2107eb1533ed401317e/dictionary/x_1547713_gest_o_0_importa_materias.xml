@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d1a10539c346b6107eb1533ed401315f" extends="sys_import_set_row" label="importa materias" max_length="40" name="x_1547713_gest_o_0_importa_materias" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Nome da matéria" label="Nome da matéria" max_length="40" name="u_rplcd_n_ascii_1232350028" type="string"/>
+        <element attributes="import_attribute_name=Carga horária" label="Carga horária" max_length="40" name="u_rplcd_n_ascii_829851107" type="integer"/>
+    </element>
+</database>

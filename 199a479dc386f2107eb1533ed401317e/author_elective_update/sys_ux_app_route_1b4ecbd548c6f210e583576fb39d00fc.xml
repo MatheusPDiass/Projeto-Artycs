@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="DELETE">
+        <app_config display_value="Gestão escolar App Config">1f4e0fd5e2c6f210e207f63a0a091e07</app_config>
+        <description/>
+        <extension_point/>
+        <fields/>
+        <icon/>
+        <interoperable>false</interoperable>
+        <name>Analytics Center</name>
+        <optional_parameters>tab,filter</optional_parameters>
+        <order>0</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>analytics-center</route_type>
+        <screen_type display_value="Analytics Center">134ecbd5c4c6f210967ef0c370bcdafc</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 15:20:29</sys_created_on>
+        <sys_id>1b4ecbd548c6f210e583576fb39d00fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Analytics Center</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_update_name>sys_ux_app_route_1b4ecbd548c6f210e583576fb39d00fc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 15:20:29</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</application>
+        <file_path/>
+        <instance_id>28e81311dbae311c199b172913961925</instance_id>
+        <instance_name>dev213003</instance_name>
+        <name>sys_ux_app_route_1b4ecbd548c6f210e583576fb39d00fc</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route"><sys_ux_app_route action="INSERT_OR_UPDATE"><app_config display_value="Gestão escolar App Config">1f4e0fd5e2c6f210e207f63a0a091e07</app_config><description/><extension_point/><fields/><icon/><interoperable>false</interoperable><name>Analytics Center</name><optional_parameters>tab,filter</optional_parameters><order>0</order><parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent><parent_macroponent_composition_element_id/><route_type>analytics-center</route_type><screen_type display_value="Analytics Center">134ecbd5c4c6f210967ef0c370bcdafc</screen_type><sys_class_name>sys_ux_app_route</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 15:20:29</sys_created_on><sys_id>1b4ecbd548c6f210e583576fb39d00fc</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Analytics Center</sys_name><sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package><sys_policy/><sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope><sys_update_name>sys_ux_app_route_1b4ecbd548c6f210e583576fb39d00fc</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 15:20:29</sys_updated_on></sys_ux_app_route></record_update>]]></payload>
+        <payload_hash>42056677</payload_hash>
+        <record_name>Analytics Center</record_name>
+        <reverted_from/>
+        <source>92352c81c30232107eb1533ed401315d</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-12-24 08:23:16</sys_created_on>
+        <sys_id>6dc29129c30a36107eb1533ed401310e</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19b4f7489200000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>UX App Route</type>
+        <update_guid>2dc29129e10a36100571be9370cd5c0e</update_guid>
+        <update_guid_history>2dc29129e10a36100571be9370cd5c0e:42056677</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-26 00:59:16</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_app_route">sys_ux_app_route</sys_db_object>
+        <sys_id>a78fea88de6d482e82dfe5f6cf78de04</sys_id>
+        <sys_metadata>1b4ecbd548c6f210e583576fb39d00fc</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Analytics Center</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_scope_delete display_value="">1a726f3e003647f483689020b3c4a931</sys_scope_delete>
+        <sys_update_name>sys_ux_app_route_1b4ecbd548c6f210e583576fb39d00fc</sys_update_name>
+        <sys_update_version display_value="sys_ux_app_route_1b4ecbd548c6f210e583576fb39d00fc">6dc29129c30a36107eb1533ed401310e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-26 00:59:16</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_uib_screen_test_values">
+    <sys_uib_screen_test_values action="INSERT_OR_UPDATE">
+        <macroponent/>
+        <macroponent_config>{
+    "029f04e053610110ac9bddeeff7b1294": {
+        "activityLogs": null,
+        "detailsContext": null,
+        "fields": null,
+        "forcedViewName": null,
+        "inputExtraParams": null,
+        "inputQuery": null,
+        "inputSysId": "2a8e052dc3c636107eb1533ed40131db",
+        "inputTable": "x_1547713_gest_o_0_alunos",
+        "isMappedToAppShell": true,
+        "screen": null,
+        "shouldSuppressGlobalEvents": true,
+        "userPrefs": null,
+        "view": "workspace-gest227o-escolar-0"
+    },
+    "table": "x_1547713_gest_o_0_alunos",
+    "sysId": "2a8e052dc3c636107eb1533ed40131db",
+    "query": null,
+    "extraParams": null,
+    "views": null,
+    "selectedTab": null
+}</macroponent_config>
+        <screen display_value="Alunos Record Page">695e8319c3c6f2107eb1533ed4013108</screen>
+        <sys_class_name>sys_uib_screen_test_values</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-26 17:06:59</sys_created_on>
+        <sys_id>d94038f1c3c2b6107eb1533ed4013158</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_update_name>sys_uib_screen_test_values_d94038f1c3c2b6107eb1533ed4013158</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-26 17:06:59</sys_updated_on>
+    </sys_uib_screen_test_values>
+</record_update>

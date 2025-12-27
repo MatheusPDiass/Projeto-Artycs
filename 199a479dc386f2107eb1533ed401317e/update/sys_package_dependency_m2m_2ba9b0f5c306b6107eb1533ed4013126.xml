@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="System Import Sets" source="com.glide.system_import_set">0c51f425bc3032108bb2f58e8d11a12d</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-26 17:48:06</sys_created_on>
+        <sys_id>2ba9b0f5c306b6107eb1533ed4013126</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-26 17:48:06</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

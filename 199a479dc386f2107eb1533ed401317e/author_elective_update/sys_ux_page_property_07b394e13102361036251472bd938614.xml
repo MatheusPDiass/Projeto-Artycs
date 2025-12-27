@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description/>
+        <name>chrome_header</name>
+        <page display_value="">47b394e15c023610e48028ab16770909</page>
+        <required_translations>[]</required_translations>
+        <route display_value="Landing Page">03b394e1b70236107d43071000c72c3f</route>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 20:23:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>07b394e13102361036251472bd938614</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_header</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_update_name>sys_ux_page_property_07b394e13102361036251472bd938614</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 20:23:54</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_1547713_gest_o_0.47b394e15c023610e48028ab16770909.route.chrome_header.03b394e1b70236107d43071000c72c3f</unique_name>
+        <value>{&#13;
+    "privatePage":{&#13;
+       "searchEnabled": false&#13;
+    }&#13;
+}</value>
+    </sys_ux_page_property>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</application>
+        <file_path/>
+        <instance_id>28e81311dbae311c199b172913961925</instance_id>
+        <instance_name>dev213003</instance_name>
+        <name>sys_ux_page_property_07b394e13102361036251472bd938614</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description/><name>chrome_header</name><page display_value="">47b394e15c023610e48028ab16770909</page><required_translations>[]</required_translations><route display_value="Landing Page">03b394e1b70236107d43071000c72c3f</route><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 20:23:54</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>07b394e13102361036251472bd938614</sys_id><sys_mod_count>0</sys_mod_count><sys_name>chrome_header</sys_name><sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package><sys_policy/><sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope><sys_update_name>sys_ux_page_property_07b394e13102361036251472bd938614</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 20:23:54</sys_updated_on><type>json</type><unique_name>x_1547713_gest_o_0.47b394e15c023610e48028ab16770909.route.chrome_header.03b394e1b70236107d43071000c72c3f</unique_name><value>{&#13;
+    "privatePage":{&#13;
+       "searchEnabled": false&#13;
+    }&#13;
+}</value></sys_ux_page_property></record_update>]]></payload>
+        <payload_hash>1732197262</payload_hash>
+        <record_name>chrome_header</record_name>
+        <reverted_from/>
+        <source>92352c81c30232107eb1533ed401315d</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-12-24 08:23:16</sys_created_on>
+        <sys_id>24299cedc30236107eb1533ed4013185</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19b4f7489200000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>UX Page Property</type>
+        <update_guid>e0299ced4102361062836f081cfeae85</update_guid>
+        <update_guid_history>e0299ced4102361062836f081cfeae85:1732197262</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 20:47:25</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>15d6d348d4ef4a418330b1198d078809</sys_id>
+        <sys_metadata>07b394e13102361036251472bd938614</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_header</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_scope_delete display_value="">1a726f3e003647f483689020b3c4a931</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_07b394e13102361036251472bd938614</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_07b394e13102361036251472bd938614">24299cedc30236107eb1533ed4013185</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 20:47:25</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

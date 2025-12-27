@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">6a5e4719c3c6f2107eb1533ed401319a</canvas>
+        <component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component>
+        <component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props>
+        <h>3</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 15:20:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ee5e4719c3c6f2107eb1533ed40131af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_update_name>par_dashboard_widget_ee5e4719c3c6f2107eb1533ed40131af</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 15:20:42</sys_updated_on>
+        <visualization/>
+        <w>47</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</application>
+        <file_path/>
+        <instance_id>28e81311dbae311c199b172913961925</instance_id>
+        <instance_name>dev213003</instance_name>
+        <name>par_dashboard_widget_ee5e4719c3c6f2107eb1533ed40131af</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">6a5e4719c3c6f2107eb1533ed401319a</canvas><component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component><component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props><h>3</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 15:20:42</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ee5e4719c3c6f2107eb1533ed40131af</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package><sys_policy/><sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope><sys_update_name>par_dashboard_widget_ee5e4719c3c6f2107eb1533ed40131af</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 15:20:42</sys_updated_on><visualization/><w>47</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-1109574957</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>d99a479dc386f2107eb1533ed4013190</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 15:20:42</sys_created_on>
+        <sys_id>e25e4719c3c6f2107eb1533ed40131b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b561912980000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 15:20:42</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>a25e47193dc6f210c9734528b1d9e6b2</update_guid>
+        <update_guid_history>a25e47193dc6f210c9734528b1d9e6b2:-1109574957</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">435e8719c3c6f2107eb1533ed401319a</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 15:20:43</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>75285686e40244aa8d73c0f8c34e8919</sys_id>
+        <sys_metadata>ee5e4719c3c6f2107eb1533ed40131af</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_scope_delete display_value="">1a726f3e003647f483689020b3c4a931</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_ee5e4719c3c6f2107eb1533ed40131af</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_ee5e4719c3c6f2107eb1533ed40131af">e25e4719c3c6f2107eb1533ed40131b3</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 15:20:43</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

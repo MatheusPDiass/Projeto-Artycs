@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="83b394e1780236101c179bdee53ab74b" sys_domain="global" table="sysapproval_approver" version="3" view="custom_portal_approval_x_1547713_gest_o_0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>comments</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-25 20:23:51</sys_created_on>
+            <sys_id>07b394e1c4023610ec0968fa7a0dca4a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sysapproval_approver" sys_domain="global" view="03b394e1ef02361096c8ab8c28a3204a">83b394e1780236101c179bdee53ab74b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-25 20:23:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sysapproval</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-25 20:23:51</sys_created_on>
+            <sys_id>cbb394e165023610548ffc7519428d4a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sysapproval_approver" sys_domain="global" view="03b394e1ef02361096c8ab8c28a3204a">83b394e1780236101c179bdee53ab74b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-25 20:23:51</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>sysapproval_approver</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-25 20:23:51</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>83b394e1780236101c179bdee53ab74b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sysapproval_approver</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+            <sys_update_name>sys_ui_section_83b394e1780236101c179bdee53ab74b</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-25 20:23:51</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Custom portal (x_1547713_gest_o_0)" name="custom_portal_approval_x_1547713_gest_o_0">03b394e1ef02361096c8ab8c28a3204a</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</application>
+        <file_path/>
+        <instance_id>28e81311dbae311c199b172913961925</instance_id>
+        <instance_name>dev213003</instance_name>
+        <name>sys_ui_section_83b394e1780236101c179bdee53ab74b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="83b394e1780236101c179bdee53ab74b" sys_domain="global" table="sysapproval_approver" version="3" view="custom_portal_approval_x_1547713_gest_o_0"><sys_ui_element action="INSERT_OR_UPDATE"><element>comments</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 20:23:51</sys_created_on><sys_id>07b394e1c4023610ec0968fa7a0dca4a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="sysapproval_approver" sys_domain="global" view="03b394e1ef02361096c8ab8c28a3204a">83b394e1780236101c179bdee53ab74b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 20:23:51</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>sysapproval</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 20:23:51</sys_created_on><sys_id>cbb394e165023610548ffc7519428d4a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="sysapproval_approver" sys_domain="global" view="03b394e1ef02361096c8ab8c28a3204a">83b394e1780236101c179bdee53ab74b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 20:23:51</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>sysapproval_approver</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 20:23:51</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>83b394e1780236101c179bdee53ab74b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>sysapproval_approver</sys_name><sys_overrides/><sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package><sys_policy/><sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope><sys_update_name>sys_ui_section_83b394e1780236101c179bdee53ab74b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 20:23:51</sys_updated_on><sys_user/><title>false</title><view display_value="Custom portal (x_1547713_gest_o_0)" name="custom_portal_approval_x_1547713_gest_o_0">03b394e1ef02361096c8ab8c28a3204a</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1233435173</payload_hash>
+        <record_name>Approval</record_name>
+        <reverted_from/>
+        <source>92352c81c30232107eb1533ed401315d</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-12-24 08:23:16</sys_created_on>
+        <sys_id>3f20246dc34236107eb1533ed401310e</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19b4f7489200000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Form Layout</type>
+        <update_guid>fb20246dff423610255216e49a4e8f0e</update_guid>
+        <update_guid_history>fb20246dff423610255216e49a4e8f0e:1233435173</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 21:18:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>2a08cddce01b4620a0f69a8f5a8ae400</sys_id>
+        <sys_metadata>83b394e1780236101c179bdee53ab74b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>sysapproval_approver</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_parent display_value="Sysapproval Approver">67f434e9bc3432108bb2f58e8d11a115</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_scope_delete display_value="">1a726f3e003647f483689020b3c4a931</sys_scope_delete>
+        <sys_update_name>sys_ui_section_83b394e1780236101c179bdee53ab74b</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_83b394e1780236101c179bdee53ab74b">3f20246dc34236107eb1533ed401310e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 21:18:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

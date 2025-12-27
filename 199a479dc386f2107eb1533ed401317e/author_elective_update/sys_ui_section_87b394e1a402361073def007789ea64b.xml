@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="87b394e1a402361073def007789ea64b" sys_domain="global" table="sys_user" version="3" view="custom_portal_settings_x_1547713_gest_o_0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>time_zone</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-25 20:23:55</sys_created_on>
+            <sys_id>8fb394e1a30236105f9ae550a279a84b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sys_user" sys_domain="global" view="8bb394e10e023610e1830c0eea997c4b">87b394e1a402361073def007789ea64b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-25 20:23:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-25 20:23:55</sys_created_on>
+            <sys_id>83b394e136023610db0ed97be5fadf4c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sys_user" sys_domain="global" view="8bb394e10e023610e1830c0eea997c4b">87b394e1a402361073def007789ea64b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-25 20:23:55</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>preferred_language</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-25 20:23:55</sys_created_on>
+            <sys_id>0fb394e19d023610aa0f869adaa0f249</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sys_user" sys_domain="global" view="8bb394e10e023610e1830c0eea997c4b">87b394e1a402361073def007789ea64b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-25 20:23:55</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>sys_user</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-25 20:23:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>87b394e1a402361073def007789ea64b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sys_user</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+            <sys_update_name>sys_ui_section_87b394e1a402361073def007789ea64b</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-25 20:23:55</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Custom portal settings (x_1547713_gest_o_0)" name="custom_portal_settings_x_1547713_gest_o_0">8bb394e10e023610e1830c0eea997c4b</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</application>
+        <file_path/>
+        <instance_id>28e81311dbae311c199b172913961925</instance_id>
+        <instance_name>dev213003</instance_name>
+        <name>sys_ui_section_87b394e1a402361073def007789ea64b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="87b394e1a402361073def007789ea64b" sys_domain="global" table="sys_user" version="3" view="custom_portal_settings_x_1547713_gest_o_0"><sys_ui_element action="INSERT_OR_UPDATE"><element>time_zone</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 20:23:55</sys_created_on><sys_id>8fb394e1a30236105f9ae550a279a84b</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="sys_user" sys_domain="global" view="8bb394e10e023610e1830c0eea997c4b">87b394e1a402361073def007789ea64b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 20:23:55</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 20:23:55</sys_created_on><sys_id>83b394e136023610db0ed97be5fadf4c</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="sys_user" sys_domain="global" view="8bb394e10e023610e1830c0eea997c4b">87b394e1a402361073def007789ea64b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 20:23:55</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>preferred_language</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 20:23:55</sys_created_on><sys_id>0fb394e19d023610aa0f869adaa0f249</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="sys_user" sys_domain="global" view="8bb394e10e023610e1830c0eea997c4b">87b394e1a402361073def007789ea64b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 20:23:55</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>sys_user</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 20:23:55</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>87b394e1a402361073def007789ea64b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>sys_user</sys_name><sys_overrides/><sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package><sys_policy/><sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope><sys_update_name>sys_ui_section_87b394e1a402361073def007789ea64b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 20:23:55</sys_updated_on><sys_user/><title>false</title><view display_value="Custom portal settings (x_1547713_gest_o_0)" name="custom_portal_settings_x_1547713_gest_o_0">8bb394e10e023610e1830c0eea997c4b</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-998189256</payload_hash>
+        <record_name>User</record_name>
+        <reverted_from/>
+        <source>92352c81c30232107eb1533ed401315d</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-12-24 08:23:16</sys_created_on>
+        <sys_id>6920a065c34236107eb1533ed4013128</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19b4f7489200000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Form Layout</type>
+        <update_guid>2920a0653e42361030e8ec0caca8aa28</update_guid>
+        <update_guid_history>2920a0653e42361030e8ec0caca8aa28:-998189256</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 21:18:05</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>1e044cc98f124c009aa49d60b16a4000</sys_id>
+        <sys_metadata>87b394e1a402361073def007789ea64b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>sys_user</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_parent display_value="Sys User">6301f821bc3032108bb2f58e8d11a1b3</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_scope_delete display_value="">1a726f3e003647f483689020b3c4a931</sys_scope_delete>
+        <sys_update_name>sys_ui_section_87b394e1a402361073def007789ea64b</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_87b394e1a402361073def007789ea64b">6920a065c34236107eb1533ed4013128</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 21:18:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

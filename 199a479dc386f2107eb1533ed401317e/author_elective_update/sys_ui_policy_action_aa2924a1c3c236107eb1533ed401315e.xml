@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field>status</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 21:57:27</sys_created_on>
+        <sys_id>aa2924a1c3c236107eb1533ed401315e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>status</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_update_name>sys_ui_policy_action_aa2924a1c3c236107eb1533ed401315e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 21:57:27</sys_updated_on>
+        <table>x_1547713_gest_o_0_alunos</table>
+        <ui_policy display_value="Read only fields">1e2924a1c3c236107eb1533ed401312a</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=aa2924a1c3c236107eb1533ed401315e"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</application>
+        <file_path/>
+        <instance_id>28e81311dbae311c199b172913961925</instance_id>
+        <instance_name>dev213003</instance_name>
+        <name>sys_ui_policy_action_aa2924a1c3c236107eb1533ed401315e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>true</disabled><field>status</field><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-25 21:57:27</sys_created_on><sys_id>aa2924a1c3c236107eb1533ed401315e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>status</sys_name><sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package><sys_policy/><sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope><sys_update_name>sys_ui_policy_action_aa2924a1c3c236107eb1533ed401315e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-25 21:57:27</sys_updated_on><table>x_1547713_gest_o_0_alunos</table><ui_policy display_value="Read only fields">1e2924a1c3c236107eb1533ed401312a</ui_policy><value/><value_action>ignore</value_action><visible>ignore</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=aa2924a1c3c236107eb1533ed401315e"/></record_update>]]></payload>
+        <payload_hash>1842723575</payload_hash>
+        <record_name>status</record_name>
+        <reverted_from/>
+        <source>d99a479dc386f2107eb1533ed4013190</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-25 21:57:27</sys_created_on>
+        <sys_id>ae2924a1c3c236107eb1533ed401316e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b578450150000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-25 21:57:27</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>a62924a172c23610bc87f3df933b4461</update_guid>
+        <update_guid_history>a62924a172c23610bc87f3df933b4461:1842723575</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-26 00:56:57</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>1c80a9691efa4c54844037b62e694810</sys_id>
+        <sys_metadata>aa2924a1c3c236107eb1533ed401315e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>status</sys_name>
+        <sys_package display_value="Gestão escolar" source="x_1547713_gest_o_0">199a479dc386f2107eb1533ed401317e</sys_package>
+        <sys_parent display_value="Read only fields">1e2924a1c3c236107eb1533ed401312a</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Gestão escolar">199a479dc386f2107eb1533ed401317e</sys_scope>
+        <sys_scope_delete display_value="">1a726f3e003647f483689020b3c4a931</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_aa2924a1c3c236107eb1533ed401315e</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_aa2924a1c3c236107eb1533ed401315e">ae2924a1c3c236107eb1533ed401316e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-26 00:56:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

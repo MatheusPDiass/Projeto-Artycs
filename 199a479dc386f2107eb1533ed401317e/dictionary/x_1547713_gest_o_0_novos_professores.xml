@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d43cf03dc306b6107eb1533ed40131f7" extends="sys_import_set_row" label="novos professores" max_length="40" name="x_1547713_gest_o_0_novos_professores" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Email" label="Email" max_length="40" name="u_email" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Nome completo" label="Nome completo" max_length="40" name="u_nome_completo" type="string"/>
+    </element>
+</database>
